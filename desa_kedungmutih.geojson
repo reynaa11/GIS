@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Desa Kedungmutih",
+        "kecamatan": "Wedung",
+        "kabupaten": "Demak",
+        "source": "Wikipedia / dokumen lokal (pencarian web)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.62139,
+          -6.72083
+        ]
+      }
+    }
+  ]
+}

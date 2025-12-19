@@ -1,0 +1,65 @@
+===========================================
+CARA MENJALANKAN APLIKASI SIG DESA
+===========================================
+
+LANGKAH 1: JALANKAN LARAGON
+----------------------------
+1. Buka aplikasi Laragon
+2. Klik tombol "Start All" 
+3. Pastikan Apache dan MySQL berstatus "Running" (hijau)
+
+LANGKAH 2: BUKA APLIKASI DI BROWSER
+-----------------------------------
+Buka browser (Chrome/Firefox/Edge) dan akses:
+http://localhost/Reynita/
+
+LANGKAH 3: SETUP DATABASE (Jika Belum)
+---------------------------------------
+Jika muncul error database, ada 2 cara:
+
+CARA A: Otomatis (Paling Mudah)
+- Buka: http://localhost/Reynita/auto_setup.php
+- Tunggu hingga selesai
+- Klik "Lanjut ke Aplikasi"
+
+CARA B: Manual via phpMyAdmin
+- Buka: http://localhost/phpmyadmin
+- Klik "New" → Buat database: sig_desa
+- Pilih database sig_desa
+- Klik tab "Import"
+- Pilih file database.sql
+- Klik "Go"
+
+LANGKAH 4: GUNAKAN APLIKASI
+----------------------------
+Setelah database siap, Anda bisa:
+
+1. Lihat Peta:
+   http://localhost/Reynita/
+
+2. Lihat Dashboard:
+   http://localhost/Reynita/dashboard.php
+
+3. Kelola Data (Admin):
+   http://localhost/Reynita/admin.php
+
+===========================================
+TROUBLESHOOTING
+===========================================
+
+❌ Halaman tidak muncul?
+   → Pastikan Apache berjalan di Laragon
+
+❌ Error "Database tidak ditemukan"?
+   → Jalankan auto_setup.php atau import database.sql
+
+❌ Port 80 sudah digunakan?
+   → Cek port Apache di Laragon Settings
+
+❌ MySQL tidak berjalan?
+   → Klik "Start All" di Laragon
+
+===========================================
+
+
+
